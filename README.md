@@ -1,5 +1,13 @@
 # FAA CIFP Data Package
 
+> **Retired.** This repository is no longer maintained and the `faa-cifp-data`
+> snap is no longer used. Its only consumer, the pyEfis Virtual VFR overlay, has
+> been removed, and pyEfis no longer plugs this snap. FAA CIFP data now reaches
+> pyEfis devices through the signed `procedures` and `airspace` packs from
+> [makerplane-data](https://github.com/billmallard/makerplane-data), published at
+> https://navdata.aerocommons.org. The rest of this README describes the package
+> as it was, for reference only.
+
 **Status:** Open Source — Experimental Amateur-Built Category  
 **License:** Build tooling is open source; CIFP data is FAA public data (see FAA disclaimers in the data zip)  
 **Distribution:** Snap package on snapcraft.io (`faa-cifp-data`)
